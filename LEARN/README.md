@@ -13,9 +13,11 @@
 | 05 | Commands | CLI 命令系统 | ✅ 完成 |
 | 06 | Services | 后端服务层 | ✅ 完成 |
 | 07 | Ink UI | CLI UI 框架 | ✅ 完成 |
-| 08 | MCP 集成 | Model Context Protocol | 📋 计划中 |
-| 09 | 安全系统 | 权限与验证 | 📋 计划中 |
-| 10 | 整体架构 | 系统架构总结 | 📋 计划中 |
+| 08 | RAG 与召回 | Claude Code 是否使用 RAG | ✅ 完成 |
+| 09 | 文档腐败 | 大型知识库如何影响 Claude | ✅ 完成 |
+| 10 | MCP 集成 | Model Context Protocol | 📋 计划中 |
+| 11 | 安全系统 | 权限与验证 | 📋 计划中 |
+| 12 | 整体架构 | 系统架构总结 | 📋 计划中 |
 
 ---
 
@@ -70,6 +72,18 @@
 - useInput/useApp Hooks
 - Yoga 布局引擎
 
+#### 08 - RAG 与召回
+- 代码库里未见标准 embedding-based RAG
+- memory 属于 frontmatter + sideQuery 召回
+- GlobalSearch 属于 ripgrep 文本搜索
+- file-index 属于模糊文件检索
+
+#### 09 - 文档腐败
+- 大型文档库不会天然让 Claude 变强
+- 结构不稳和知识腐败会明显拉低表现
+- Claude 更怕“层级混乱”而不是“文档多”
+- 顶层索引和权威边界非常重要
+
 ---
 
 ## 学习笔记列表
@@ -83,7 +97,9 @@ LEARN/
 ├── 04-tools-system.md     # 工具系统
 ├── 05-commands-system.md  # 命令系统
 ├── 06-services-layer.md   # 服务层
-└── 07-ink-ui-framework.md # Ink UI 框架
+├── 07-ink-ui-framework.md # Ink UI 框架
+├── 08-rag-vs-claude-code.md # RAG 与 Claude Code 的关系
+└── 09-doc-rot-and-knowledge-corruption.md # 文档腐败与知识库质量
 ```
 
 ---

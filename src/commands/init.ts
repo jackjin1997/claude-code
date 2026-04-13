@@ -163,6 +163,7 @@ Skills add capabilities Claude can use on demand without bloating every session.
 **Then suggest additional skills** beyond the queue when you find:
 - Reference knowledge for specific tasks (conventions, patterns, style guides for a subsystem)
 - Repeatable workflows the user would want to trigger directly (deploy, fix an issue, release process, verify changes)
+- Documentation-heavy repositories, learning repositories, or repos that are likely to accumulate many markdown notes — in those cases suggest a dedicated `docs` skill plus a `DOCS.md` entrypoint so documentation work stays structured and Claude-friendly
 
 For each suggested skill, provide: name, one-line purpose, and why it fits this repo.
 
